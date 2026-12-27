@@ -2,4 +2,5 @@
 //! local JSON Lines file, forwards it to the configured destinations with a few retries, and
 //! lists what it stored.
 
+pub mod headers;
 pub mod util;

@@ -1,0 +1,5 @@
+//! rust-webhooks: a small webhook relay. It receives webhooks over HTTP, stores each one in a
+//! local JSON Lines file, forwards it to the configured destinations with a few retries, and
+//! lists what it stored.
+
+pub mod util;

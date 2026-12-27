@@ -1,0 +1,20 @@
+[package]
+name = "rust-webhooks"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+# Pick dependency versions that build on rust-version when the lock file is regenerated.
+resolver = "3"
+description = "A small webhook relay: stores incoming webhooks and forwards them with retries"
+license = "MIT"
+repository = "https://github.com/coreyhaines31/rust-webhooks"
+readme = "README.md"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+signal-hook = { version = "0.3", default-features = false, features = ["iterator"] }
+ureq = { version = "2", default-features = false, features = ["tls"] }
+
+[profile.release]
+strip = true

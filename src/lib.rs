@@ -3,4 +3,5 @@
 //! lists what it stored.
 
 pub mod headers;
+pub mod store;
 pub mod util;
